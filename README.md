@@ -2,7 +2,7 @@
 
 **I build ML and AI systems that make it to production, and I evaluate them honestly.**
 
-MS graduate from Northeastern University (**December 2026**), focused on the engineering that turns models into systems people can actually use. Currently a **Graduate Research Assistant in the D2R2 Lab at Northeastern**, building ML models (graph neural networks, interatomic potentials) that predict material properties directly from structure, replacing slow first-principles simulation. Previously an **AI Engineer Intern at ProjectPathAI** (Boston), where I owned the retrieval and grounding layer of a production RAG document assistant.
+MS graduate from Northeastern University (**December 2026**), focused on the engineering that turns models into systems people can actually use. Previously a **Graduate Research Assistant in the D2R2 Lab at Northeastern**, where I built ML models (graph neural networks, interatomic potentials) that predict material properties directly from structure, replacing slow first-principles simulation, and an **AI Engineer Intern at ProjectPathAI** (Boston), where I owned the retrieval and grounding layer of a production RAG document assistant.
 
 My work keeps coming back to one question: how do you take modern ML from a notebook to something dependable in production? In practice that means grounded, verifiable retrieval, deep-learning models built and trained from the ground up, and honest evaluation of where models break rather than just in-distribution metrics.
 
